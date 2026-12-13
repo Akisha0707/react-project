@@ -1,8 +1,15 @@
 import '/src/components/Alert.css';
+import clsx from 'clsx';
 
-export const Alert = ({ children }) => {
+export const Alert = ({ variant, outlined, elevated, children }) => {
     return (
-        <p className='alert'>
+        <p className={clsx(
+            'alert',
+            variant, {
+            'is-outlined': outlined,
+            'is-elevated': elevated,
+            })}
+        >
             {children}
         </p>
     );
