@@ -1,6 +1,6 @@
 import '/src/components/Alert.css';
 import clsx from 'clsx';
-import { FaBabyCarriage } from "react-icons/fa";
+import { AiFillCaretRight } from "react-icons/ai";
 
 export const Alert = ({ variant, outlined, elevated, children }) => {
     return (
@@ -11,8 +11,7 @@ export const Alert = ({ variant, outlined, elevated, children }) => {
             'is-elevated': elevated,
         })}
         >
-            <FaBabyCarriage/>
-            {children}
+            <AiFillCaretRight className='my-icon' size='20px'/> {children}
         </p>
     );
 }

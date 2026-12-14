@@ -1,7 +1,7 @@
 import Booklist from './BookList'
 import Product from './Product'
 import { Alert } from '/src/components/Alert'
-
+import Button from './Button'
 
 const favBooks = [
   { id: "id-1", name: "JS for beginners" },
@@ -29,6 +29,8 @@ export default function App() {
       <Alert variant='error'>There was an error during your last transaction</Alert>
       <Alert variant='success'>Payment received, thank you for your purchase</Alert>
       <Alert variant='warning'>Please updatr your profile contacts information!</Alert>
+      <Button variant='primary'>Login</Button>
+      <Button variant='secondary'>Follow</Button>
     </>
   );
 }

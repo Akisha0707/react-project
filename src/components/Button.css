@@ -1,0 +1,13 @@
+.buttton {
+  margin: 15px;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.button.primary {
+  background-color: aqua;
+}
+
+.button.secondary {
+  background-color: blueviolet;
+}
