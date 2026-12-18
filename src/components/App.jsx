@@ -29,8 +29,9 @@ export default function App() {
       <Alert variant='error'>There was an error during your last transaction</Alert>
       <Alert variant='success'>Payment received, thank you for your purchase</Alert>
       <Alert variant='warning'>Please updatr your profile contacts information!</Alert>
-      <Button variant='primary'>Login</Button>
+       <Button variant='primary'>Login</Button>
       <Button variant='secondary'>Follow</Button>
     </>
   );
 }
+
